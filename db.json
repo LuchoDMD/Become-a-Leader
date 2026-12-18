@@ -367,6 +367,360 @@
           }
         ]
       }
+    },
+    {
+      "id": "uzO-UsSCQcg",
+      "fecha_inicio": "2026-12-12T22:37:19.722Z",
+      "fecha_fin": "2026-12-12T22:37:19.722Z",
+      "puntuacion": 0,
+      "personaje": {
+        "id": "c91e",
+        "nombre": "Alcapon",
+        "tipo": "ghost",
+        "equipo": [
+          {
+            "id": "94",
+            "especie": "gengar",
+            "tipos": [
+              "ghost",
+              "poison"
+            ],
+            "nivel": 100,
+            "vidaActual": 161,
+            "estadisticas": {
+              "hp": 161,
+              "atk": 276,
+              "def": 254,
+              "satk": 393,
+              "sdef": 290,
+              "spd": 375
+            },
+            "movimientos": [
+              {
+                "nombre": "shadow-ball",
+                "tipo": "ghost",
+                "clase": "special",
+                "potencia": 80,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              },
+              {
+                "nombre": "dark-pulse",
+                "tipo": "dark",
+                "clase": "special",
+                "potencia": 80,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              },
+              {
+                "nombre": "energy-ball",
+                "tipo": "grass",
+                "clase": "special",
+                "potencia": 90,
+                "precision": 100,
+                "usos": 10,
+                "pp": 10
+              },
+              {
+                "nombre": "sludge-bomb",
+                "tipo": "poison",
+                "clase": "special",
+                "potencia": 90,
+                "precision": 100,
+                "usos": 10,
+                "pp": 10
+              }
+            ],
+            "idEntrenador": "c91e"
+          },
+          {
+            "id": "356",
+            "especie": "dusclops",
+            "tipos": [
+              "ghost"
+            ],
+            "nivel": 100,
+            "vidaActual": 125,
+            "estadisticas": {
+              "hp": 125,
+              "atk": 285,
+              "def": 404,
+              "satk": 262,
+              "sdef": 375,
+              "spd": 181
+            },
+            "movimientos": [
+              {
+                "nombre": "shadow-punch",
+                "tipo": "ghost",
+                "clase": "physical",
+                "potencia": 60,
+                "precision": null,
+                "usos": 20,
+                "pp": 20
+              },
+              {
+                "nombre": "thunder-punch",
+                "tipo": "electric",
+                "clase": "physical",
+                "potencia": 75,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              },
+              {
+                "nombre": "earthquake",
+                "tipo": "ground",
+                "clase": "physical",
+                "potencia": 100,
+                "precision": 100,
+                "usos": 10,
+                "pp": 10
+              },
+              {
+                "nombre": "ice-punch",
+                "tipo": "ice",
+                "clase": "physical",
+                "potencia": 75,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              }
+            ],
+            "idEntrenador": "c91e"
+          },
+          {
+            "id": "609",
+            "especie": "chandelure",
+            "tipos": [
+              "ghost",
+              "fire"
+            ],
+            "nivel": 100,
+            "vidaActual": 136,
+            "estadisticas": {
+              "hp": 136,
+              "atk": 240,
+              "def": 317,
+              "satk": 414,
+              "sdef": 337,
+              "spd": 295
+            },
+            "movimientos": [
+              {
+                "nombre": "flamethrower",
+                "tipo": "fire",
+                "clase": "special",
+                "potencia": 90,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              },
+              {
+                "nombre": "energy-ball",
+                "tipo": "grass",
+                "clase": "special",
+                "potencia": 90,
+                "precision": 100,
+                "usos": 10,
+                "pp": 10
+              },
+              {
+                "nombre": "shadow-ball",
+                "tipo": "ghost",
+                "clase": "special",
+                "potencia": 80,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              },
+              {
+                "nombre": "dark-pulse",
+                "tipo": "dark",
+                "clase": "special",
+                "potencia": 80,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              }
+            ],
+            "idEntrenador": "c91e"
+          },
+          {
+            "id": "623",
+            "especie": "golurk",
+            "tipos": [
+              "ground",
+              "ghost"
+            ],
+            "nivel": 100,
+            "vidaActual": 208,
+            "estadisticas": {
+              "hp": 208,
+              "atk": 369,
+              "def": 302,
+              "satk": 250,
+              "sdef": 300,
+              "spd": 255
+            },
+            "movimientos": [
+              {
+                "nombre": "ice-punch",
+                "tipo": "ice",
+                "clase": "physical",
+                "potencia": 75,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              },
+              {
+                "nombre": "earthquake",
+                "tipo": "ground",
+                "clase": "physical",
+                "potencia": 100,
+                "precision": 100,
+                "usos": 10,
+                "pp": 10
+              },
+              {
+                "nombre": "thunder-punch",
+                "tipo": "electric",
+                "clase": "physical",
+                "potencia": 75,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              },
+              {
+                "nombre": "fire-punch",
+                "tipo": "fire",
+                "clase": "physical",
+                "potencia": 75,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              }
+            ],
+            "idEntrenador": "c91e"
+          },
+          {
+            "id": "442",
+            "especie": "spiritomb",
+            "tipos": [
+              "ghost",
+              "dark"
+            ],
+            "nivel": 100,
+            "vidaActual": 126,
+            "estadisticas": {
+              "hp": 126,
+              "atk": 330,
+              "def": 341,
+              "satk": 311,
+              "sdef": 360,
+              "spd": 227
+            },
+            "movimientos": [
+              {
+                "nombre": "shadow-ball",
+                "tipo": "ghost",
+                "clase": "special",
+                "potencia": 80,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              },
+              {
+                "nombre": "dark-pulse",
+                "tipo": "dark",
+                "clase": "special",
+                "potencia": 80,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              },
+              {
+                "nombre": "psybeam",
+                "tipo": "psychic",
+                "clase": "special",
+                "potencia": 65,
+                "precision": 100,
+                "usos": 20,
+                "pp": 20
+              },
+              {
+                "nombre": "water-pulse",
+                "tipo": "water",
+                "clase": "special",
+                "potencia": 60,
+                "precision": 100,
+                "usos": 20,
+                "pp": 20
+              }
+            ],
+            "idEntrenador": "c91e"
+          },
+          {
+            "id": "478",
+            "especie": "froslass",
+            "tipos": [
+              "ice",
+              "ghost"
+            ],
+            "nivel": 100,
+            "vidaActual": 165,
+            "estadisticas": {
+              "hp": 165,
+              "atk": 301,
+              "def": 276,
+              "satk": 294,
+              "sdef": 291,
+              "spd": 345
+            },
+            "movimientos": [
+              {
+                "nombre": "ice-beam",
+                "tipo": "ice",
+                "clase": "special",
+                "potencia": 90,
+                "precision": 100,
+                "usos": 10,
+                "pp": 10
+              },
+              {
+                "nombre": "shadow-ball",
+                "tipo": "ghost",
+                "clase": "special",
+                "potencia": 80,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              },
+              {
+                "nombre": "thunderbolt",
+                "tipo": "electric",
+                "clase": "special",
+                "potencia": 90,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              },
+              {
+                "nombre": "crunch",
+                "tipo": "dark",
+                "clase": "physical",
+                "potencia": 80,
+                "precision": 100,
+                "usos": 15,
+                "pp": 15
+              }
+            ],
+            "idEntrenador": "c91e"
+          }
+        ]
+      }
     }
   ],
   "rankings": [
@@ -6522,5 +6876,6 @@
       "email": "admin@gmail.com",
       "password": "admin1234"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
